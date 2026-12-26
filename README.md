@@ -34,7 +34,7 @@ I'm an aspiring Salesforce Developer passionate about building CRM solutions and
 
 ### 📫 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL here
+- LinkedIn: https://www.linkedin.com/in/anuj-shriwas
 - GitHub: https://github.com/anuj-shriwas
 
 ---
